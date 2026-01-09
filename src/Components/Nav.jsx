@@ -12,9 +12,9 @@ const Nav = () => {
                 <div className={`flex gap-10 w-full text-xl `}>
                     <div className="font-bold text-white ml-70 mt-2">Product Store</div>
                     <div className="rounded-2xl flex justify-center gap-14 w-103 p-2.5 ml-88">
-                      
+{/*                       
                         <button onClick={() => navigate("/")} className="bg-blue-900 rounded p-1 w-30"><LayoutGrid /> </button>
-                        <button onClick={() => navigate("/listview")} className="bg-green-900 rounded p-1 w-30"><List /> </button>
+                        <button onClick={() => navigate("/listview")} className="bg-green-900 rounded p-1 w-30"><List /> </button> */}
                     </div>
                     <div>
                         Cart Count: <span className="bg-red-500 px-2 py-1 ml-1">{cartCount}</span>
